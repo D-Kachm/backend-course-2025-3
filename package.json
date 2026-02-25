@@ -1,0 +1,10 @@
+{
+  "name": "backend-course-2025-3",
+  "version": "1.0.0",
+  "main": "index.js",
+  "author": "D-Kachm <Denys.Kachmar@lnu.edu.ua>",
+  "license": "MIT",
+  "dependencies": {
+    "commander": "^14.0.3"
+  }
+}
